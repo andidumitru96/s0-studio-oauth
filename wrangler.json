@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "s0-studio-oauth",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "8ac53e99-ca10-4f76-b243-a22d0f59df45",
+			"database_name": "s0-studio-oauth"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
